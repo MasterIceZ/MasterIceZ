@@ -12,10 +12,10 @@
 </p>
 
 ## :computer:	Position
-- Student at [Chulalongkorn University](https://www.chula.ac.th/) (Computer Engineering)
 - Problem writer of [IOI Thailand Task Team](https://thailand-oi-task-team.github.io/)
 - Developer of [programming.in.th](https://programming.in.th)
 - Frontend Developer of [ISD SGCU](https://github.com/isd-sgcu)
+- Member of [Computer Graphics Lab (CG&A)](https://www.cp.eng.chula.ac.th/~pizzanu/lab.html) at [Dept. of Computer Engineering](https://www.cp.eng.chula.ac.th/)
 
 ## :trophy: Achievement
 - Placed 30th of [2025 ICPC Asia Pacific Championship](https://apac.icpc.global/)
@@ -39,4 +39,4 @@
   </a>
 </p>
 
-(Latest Update: 26 Jun 2025)
+(Latest Update: 30 Nov 2026)
